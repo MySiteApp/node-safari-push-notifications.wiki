@@ -58,9 +58,4 @@ openssl pkcs12 -in key.p12 -out key.pem -nodes -clcerts
 intermediate.pem
 ----------------
 
-Similarly, use the following command to convert cer file to pem.
-
-```console
- openssl x509 -inform PEM -in AppleWWDRCAG3.cer -out intermediate.crt
-```
-
+Similarly, import `AppleWWDRCAG3.cer` to `Keychain Access` and export it as `intermediate.pem`
