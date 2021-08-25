@@ -32,7 +32,7 @@ Upload your [CSR](https://stackoverflow.com/a/12126696/11792577) and click Conti
 
 Download your cert file `website_aps_production.cer`
 
-## 2. Download Apple Worldwide Developer Relations Intermediate Certificate Expiration
+## 2. Download Apple Worldwide Developer Relations Intermediate Certificate
 
 Go to this [blog(Apple Worldwide Developer Relations Intermediate Certificate Expiration)](https://developer.apple.com/support/expiration/) or download directly [here(AppleWWDRCAG3.cer)](https://www.apple.com/certificateauthority/AppleWWDRCAG3.cer)
 
